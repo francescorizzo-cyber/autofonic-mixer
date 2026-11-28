@@ -257,7 +257,10 @@ the XR18 / MR18 and the X32 (X-USB card) also the sound check and the automatic 
   (2.9.1). His virtual soundcheck reports showed that the L-20 REC/PLAY keys work like key presses, and his phone
   found that on Android 17 Chrome and Edge need a permission to open the monitor page (2.9.5). His EQ settings
   became the starting EQ of the two ukulele instruments, and his PC report made the virtual soundcheck loop more
-  reliable (2.9.6). And he told the ZOOM
+  reliable (2.9.6). His tests and ideas also brought the L-20 effects into the app: the effect type read from the
+  mixer, the effect name under the FX1 RTN / FX2 RTN strips and FX faders in line with the others on the PC (2.9.11),
+  the effect type with TONE/TIME and DECAY/F.B. in the FX return page (2.9.12), and rotary knobs for the effects
+  like on the mixer, with no EQ on the FX return pages (2.9.13). And he told the ZOOM
   LiveTrak users group how his tests are going, with videos of AutoFonic Mixer on his L-20: thank you Alan!
 - **Thomas** (L-20R on Ubuntu Linux): his reports brought back the FX1 RTN / FX2 RTN strips with an older models
   file (2.9.4), a phone monitor page that no longer moves the faders while you scroll, and, with his diary, the fix
@@ -516,7 +519,10 @@ acquisto.
   hanno mostrato che i tasti REC/PLAY del L-20 funzionano come pressioni del tasto, e il suo telefono ha scoperto che
   su Android 17 Chrome ed Edge vogliono un permesso per aprire la pagina dei monitor (2.9.5). Le sue regolazioni
   sono diventate l'EQ di partenza dei due ukulele e il suo rapporto dal PC ha reso più affidabile il loop del
-  soundcheck virtuale (2.9.6). E ha raccontato nel
+  soundcheck virtuale (2.9.6). Le sue prove e le sue idee hanno portato nell'app anche gli effetti del L-20: il tipo
+  di effetto letto dal mixer, il nome dell'effetto sotto le strisce FX1 RTN / FX2 RTN e i fader FX allineati agli
+  altri sul PC (2.9.11), il tipo di effetto con TONE/TIME e DECAY/F.B. nella pagina del ritorno (2.9.12) e le
+  manopole rotanti degli effetti come sul mixer, senza EQ nelle pagine dei ritorni FX (2.9.13). E ha raccontato nel
   gruppo degli utenti ZOOM LiveTrak come vanno le sue prove, con i video di AutoFonic Mixer sul suo L-20: grazie Alan!
 - **Thomas** (L-20R su Ubuntu Linux): i suoi rapporti hanno riportato le strisce FX1 RTN / FX2 RTN con un file
   modelli vecchio (2.9.4), una pagina dei monitor dal telefono che non sposta più i fader mentre scorri e, con il suo
