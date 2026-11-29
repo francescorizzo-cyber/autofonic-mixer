@@ -265,7 +265,8 @@ the XR18 / MR18 and the X32 (X-USB card) also the sound check and the automatic 
 - **Thomas** (L-20R on Ubuntu Linux): his reports brought back the FX1 RTN / FX2 RTN strips with an older models
   file (2.9.4), a phone monitor page that no longer moves the faders while you scroll, and, with his diary, the fix
   for the Linux crash with Monitors from the phone (2.9.5), and clearer L-20 sound check messages on the PC (2.9.6).
-  Thank you Thomas!
+  His ideas also became the "Start from the main mix" button for the musicians' monitors (2.9.10) and the
+  "MUTE only in the main mix" option, which keeps a channel in the monitors (2.9.11). Thank you Thomas!
 - **The L-20R users** who sent reports from their mixers: thanks to them the FX1 / FX2 return faders were found
   in the mixer state and are now in the app (2.8.23).
 
@@ -527,7 +528,8 @@ acquisto.
 - **Thomas** (L-20R su Ubuntu Linux): i suoi rapporti hanno riportato le strisce FX1 RTN / FX2 RTN con un file
   modelli vecchio (2.9.4), una pagina dei monitor dal telefono che non sposta più i fader mentre scorri e, con il suo
   diario, la correzione del crash su Linux con Monitor dal telefono (2.9.5), e messaggi più chiari del sound check
-  del L-20 sul PC (2.9.6). Grazie Thomas!
+  del L-20 sul PC (2.9.6). Dalle sue idee sono nati anche il tasto «Parti dal mix di sala» dei monitor dei musicisti
+  (2.9.10) e l'opzione «MUTE solo nel mix principale», che lascia il canale nei monitor (2.9.11). Grazie Thomas!
 - **Gli utenti del L-20R** che hanno mandato i rapporti dai loro mixer: grazie a loro sono stati trovati nello
   stato del mixer i fader dei ritorni FX1 / FX2, che ora sono nell'app (2.8.23).
 
