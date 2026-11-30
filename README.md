@@ -24,6 +24,7 @@ every channel.  In **10 languages**.
 
 ## 🆕 News
 
+- **2.9.16** · 30 Nov 2026 — 🤖 PC, ZOOM L-20 / L-20R: **the AI now moves the faders** (AI Auto and sound check), like on the L12next: faders, monitor sends and EQ of CH1-16; the gain stays advice-only (analog knobs). Connect both the USB cable (audio) and the BTA-1 (commands)
 - **2.9.15** · 30 Nov 2026 — 🔗 PC: **join channels in stereo** (☰ › More), like the 🔗 button of the phone app: choose the pairs (e.g. CH15 + CH16) and they move together — fader, mute, solo, sends, EQ — while pan and gain stay separate
 - **2.9.14** · 29 Nov 2026 — 🅿️ PC full version: **PayPal now unlocks the program by itself**, like the card: press 🅿 PayPal in the 🔑 Unlock window, pay, and the program unlocks (keep the window open); the unlock code also arrives by email
 - **2.9.9** · 25 Nov 2026 — 📱 phone: **monitors for the musicians** in the app too: the sound engineer's phone stays connected to the mixer and shows a QR code, every musician sets their own monitor mix from the browser of their phone (iPhone and Android, nothing to install), on Wi-Fi or on the hotspot of that phone · free during the 7-day trial, then an optional extra on Google Play (€2.99)
@@ -297,6 +298,7 @@ tutti i canali.  In **10 lingue**.
 
 ## 🆕 Novità
 
+- **2.9.16** · 30 nov 2026 — 🤖 PC, ZOOM L-20 / L-20R: **l'AI muove i fader** (AI Auto e sound check), come sul L12next: fader, mandate dei monitor ed EQ di CH1-16; il gain resta a consigli (manopole analogiche). Collega sia il cavo USB (audio) sia il BTA-1 (comandi)
 - **2.9.15** · 30 nov 2026 — 🔗 PC: **unisci canali in stereo** (☰ › Altro), come il tasto 🔗 dell'app del telefono: scegli le coppie (es. CH15 + CH16) e si muovono insieme — fader, mute, solo, mandate, EQ — mentre pan e gain restano separati
 - **2.9.14** · 29 nov 2026 — 🅿️ PC, versione completa: **anche con PayPal il programma si sblocca da solo**, come con la carta: premi 🅿 PayPal nella finestra 🔑 Sblocca, paga e il programma si sblocca (tieni aperta la finestra); il codice di sblocco arriva anche per email
 - **2.9.9** · 25 nov 2026 — 📱 telefono: **monitor per i musicisti** anche nell'app: il telefono del fonico resta collegato al mixer e mostra un QR, ogni musicista regola il suo monitor dal browser del suo telefono (iPhone e Android, niente da installare), sulla Wi-Fi o sull'hotspot di quel telefono · gratis nei 7 giorni di prova, poi un'aggiunta facoltativa su Google Play (2,99 €)
