@@ -24,6 +24,7 @@ every channel.  In **10 languages**.
 
 ## 🆕 News
 
+- **2.9.18** · 30 Nov 2026 — 🔗 PC: "Join channels in stereo" now also has **FX1 RTN + FX2 RTN** (ZOOM L-20), like the phone app
 - **2.9.17** · 30 Nov 2026 — 💳 PC full version: **€11.99**, one time only (card or PayPal, the program unlocks by itself)
 - **2.9.16** · 30 Nov 2026 — 🤖 PC, ZOOM L-20 / L-20R: **the AI now moves the faders** (AI Auto and sound check), like on the L12next: faders, monitor sends and EQ of CH1-16; the gain stays advice-only (analog knobs). Connect both the USB cable (audio) and the BTA-1 (commands)
 - **2.9.15** · 30 Nov 2026 — 🔗 PC: **join channels in stereo** (☰ › More), like the 🔗 button of the phone app: choose the pairs (e.g. CH15 + CH16) and they move together — fader, mute, solo, sends, EQ — while pan and gain stay separate
@@ -299,6 +300,7 @@ tutti i canali.  In **10 lingue**.
 
 ## 🆕 Novità
 
+- **2.9.18** · 30 nov 2026 — 🔗 PC: in "Unisci canali in stereo" anche **FX1 RTN + FX2 RTN** (ZOOM L-20), come nell'app del telefono
 - **2.9.17** · 30 nov 2026 — 💳 versione completa per PC: **11,99 €**, una volta sola (carta o PayPal, il programma si sblocca da solo)
 - **2.9.16** · 30 nov 2026 — 🤖 PC, ZOOM L-20 / L-20R: **l'AI muove i fader** (AI Auto e sound check), come sul L12next: fader, mandate dei monitor ed EQ di CH1-16; il gain resta a consigli (manopole analogiche). Collega sia il cavo USB (audio) sia il BTA-1 (comandi)
 - **2.9.15** · 30 nov 2026 — 🔗 PC: **unisci canali in stereo** (☰ › Altro), come il tasto 🔗 dell'app del telefono: scegli le coppie (es. CH15 + CH16) e si muovono insieme — fader, mute, solo, mandate, EQ — mentre pan e gain restano separati
