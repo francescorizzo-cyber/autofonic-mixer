@@ -273,6 +273,10 @@ the XR18 / MR18 and the X32 (X-USB card) also the sound check and the automatic 
   for the Linux crash with Monitors from the phone (2.9.5), and clearer L-20 sound check messages on the PC (2.9.6).
   His ideas also became the "Start from the main mix" button for the musicians' monitors (2.9.10) and the
   "MUTE only in the main mix" option, which keeps a channel in the monitors (2.9.11). Thank you Thomas!
+- **Michalis** (L-20 live with Windows): his requests became "Join channels in stereo" on the PC (2.9.15), the AI
+  that moves the L-20 faders (2.9.16) and FX1 RTN + FX2 RTN in the stereo link (2.9.18), and his patient reports
+  made the Windows audio smarter: if a driver gives only silence the next one is tried by itself (2.9.19). Thank you
+  Michalis!
 - **The L-20R users** who sent reports from their mixers: thanks to them the FX1 / FX2 return faders were found
   in the mixer state and are now in the app (2.8.23).
 
@@ -542,6 +546,10 @@ acquisto.
   diario, la correzione del crash su Linux con Monitor dal telefono (2.9.5), e messaggi più chiari del sound check
   del L-20 sul PC (2.9.6). Dalle sue idee sono nati anche il tasto «Parti dal mix di sala» dei monitor dei musicisti
   (2.9.10) e l'opzione «MUTE solo nel mix principale», che lascia il canale nei monitor (2.9.11). Grazie Thomas!
+- **Michalis** (L-20 dal vivo con Windows): dalle sue richieste sono nati «Unisci canali in stereo» sul PC (2.9.15),
+  l'AI che muove i fader del L-20 (2.9.16) e FX1 RTN + FX2 RTN nell'unione stereo (2.9.18), e i suoi rapporti pazienti
+  hanno reso più furbo l'audio su Windows: se un driver dà solo silenzio si prova da solo il successivo (2.9.19).
+  Grazie Michalis!
 - **Gli utenti del L-20R** che hanno mandato i rapporti dai loro mixer: grazie a loro sono stati trovati nello
   stato del mixer i fader dei ritorni FX1 / FX2, che ora sono nell'app (2.8.23).
 
