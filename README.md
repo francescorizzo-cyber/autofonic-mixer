@@ -24,6 +24,7 @@ every channel.  In **10 languages**.
 
 ## 🆕 News
 
+- **2.9.19** · 2 Dec 2026 — 🔊 PC: if the computer gives only silence from the mixer, AutoFonic **tries the next audio driver by itself** and tells you what to check · 📄 report saved on your real Desktop · QR window fits small screens (click the QR to enlarge it)
 - **2.9.18** · 30 Nov 2026 — 🔗 PC: "Join channels in stereo" now also has **FX1 RTN + FX2 RTN** (ZOOM L-20), like the phone app
 - **2.9.17** · 30 Nov 2026 — 💳 PC full version: **€11.99**, one time only (card or PayPal, the program unlocks by itself)
 - **2.9.16** · 30 Nov 2026 — 🤖 PC, ZOOM L-20 / L-20R: **the AI now moves the faders** (AI Auto and sound check), like on the L12next: faders, monitor sends and EQ of CH1-16; the gain stays advice-only (analog knobs). Connect both the USB cable (audio) and the BTA-1 (commands)
@@ -304,6 +305,7 @@ tutti i canali.  In **10 lingue**.
 
 ## 🆕 Novità
 
+- **2.9.19** · 2 dic 2026 — 🔊 PC: se il computer manda solo silenzio dal mixer, AutoFonic **prova da solo il driver audio successivo** e ti dice cosa controllare · 📄 rapporto salvato sul Desktop vero · la finestra del QR si adatta agli schermi piccoli (clic sul QR per ingrandirlo)
 - **2.9.18** · 30 nov 2026 — 🔗 PC: in "Unisci canali in stereo" anche **FX1 RTN + FX2 RTN** (ZOOM L-20), come nell'app del telefono
 - **2.9.17** · 30 nov 2026 — 💳 versione completa per PC: **11,99 €**, una volta sola (carta o PayPal, il programma si sblocca da solo)
 - **2.9.16** · 30 nov 2026 — 🤖 PC, ZOOM L-20 / L-20R: **l'AI muove i fader** (AI Auto e sound check), come sul L12next: fader, mandate dei monitor ed EQ di CH1-16; il gain resta a consigli (manopole analogiche). Collega sia il cavo USB (audio) sia il BTA-1 (comandi)
