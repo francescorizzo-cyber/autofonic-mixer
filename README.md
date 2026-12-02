@@ -167,7 +167,7 @@ Sound check and AI need the **USB cable** (it carries every channel's audio) and
 
 ## 🔑 Full PC version
 
-The PC download is a **free demo**: everything works for 7 days.  **Full version: €11.99, one time only**, valid forever on
+The PC download is a **free demo**: everything works for 7 days.  **Full version: €9.99, one time only**, valid forever on
 that PC.  At the first start the demo sends only the PC code (8 characters, no personal data) to the unlock
 service, to know when the trial started.
 
@@ -178,7 +178,7 @@ You need the **code of your PC** (**🔑 Unlock** button in the program), then c
 - **[💳 Card, Google Pay or Apple Pay](https://buy.stripe.com/fZu8wO1DR85S9pugiB63K00)** (Stripe): write the code of your PC when paying — **⚡ the unlock code
   appears right after paying** and arrives by email too.
 - **🅿️ PayPal** (from 2.9.14): press **🅿 PayPal** in the program's **🔑 Unlock** window — **⚡ after paying the program unlocks by itself** and the unlock code arrives by email too.
-  With an older version: [pay with PayPal here](https://paypal.me/AutoFonicMixer/11.99EUR), then email **autofonic.mixer@gmail.com** the code of your PC.
+  With an older version: [pay with PayPal here](https://paypal.me/AutoFonicMixer/9.99EUR), then email **autofonic.mixer@gmail.com** the code of your PC.
 
 Nothing to download.  On Android: from Google Play the full version is bought inside the app.
 
@@ -440,7 +440,7 @@ Per sound check e AI servono il **cavo USB** (porta l'audio di ogni canale) e, s
 
 ## 🔑 Versione completa per PC
 
-Quello del PC è una **demo gratuita**: funziona tutto per 7 giorni.  **Versione completa: 11,99 €, una volta sola**, vale
+Quello del PC è una **demo gratuita**: funziona tutto per 7 giorni.  **Versione completa: 9,99 €, una volta sola**, vale
 per sempre su quel PC.  Al primo avvio la demo manda al servizio di sblocco solo il codice del PC (8 caratteri, nessun
 dato personale), per sapere quando è iniziata la prova.
 
@@ -451,7 +451,7 @@ Ti serve il **codice del tuo PC** (pulsante **🔑 Sblocca** nel programma), poi
 - **[💳 Carta, Google Pay o Apple Pay](https://buy.stripe.com/fZu8wO1DR85S9pugiB63K00)** (Stripe): scrivi il codice del PC mentre paghi — **⚡ il codice di sblocco
   compare subito dopo il pagamento** e arriva anche per email.
 - **🅿️ PayPal** (dalla 2.9.14): premi **🅿 PayPal** nella finestra **🔑 Sblocca** del programma — **⚡ dopo il pagamento il programma si sblocca da solo** e il codice di sblocco arriva anche per email.
-  Con una versione precedente: [paga con PayPal qui](https://paypal.me/AutoFonicMixer/11.99EUR), poi scrivi a **autofonic.mixer@gmail.com** il codice del tuo PC.
+  Con una versione precedente: [paga con PayPal qui](https://paypal.me/AutoFonicMixer/9.99EUR), poi scrivi a **autofonic.mixer@gmail.com** il codice del tuo PC.
 
 Senza scaricare niente.  Su Android: da Google Play la versione completa si compra dentro l'app.
 
