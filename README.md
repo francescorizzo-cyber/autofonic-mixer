@@ -4,9 +4,10 @@
 
 ### Your ZOOM LiveTrak, with a sound engineer inside
 **ZOOM** L12next · L-20 / L-20R · L6 / L6max — **Behringer / Midas** XR12 · XR16 · XR18 / MR18 · X32 / M32<br>
-from your **PC** (Windows, Linux, Mac) and your **Android phone**
+from your **PC** (Windows, Linux, Mac), your **Android phone** and your **iPad / iPhone**
 
 [![Google Play](https://img.shields.io/badge/Google_Play-Android_·_7--day_free_trial-45b86e?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.autofonic.mixer)
+[![App Store](https://img.shields.io/badge/App_Store-iPad_·_iPhone_·_7--day_free_trial-0d96f6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6842666743)
 [![PC](https://img.shields.io/badge/PC-Windows_·_Linux_·_Mac-555555?style=for-the-badge)](#download)
 [![Video](https://img.shields.io/badge/▶_Video-1_minute-e53935?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/lcbaCaBh8TQ)
 
@@ -24,6 +25,7 @@ every channel.  In **10 languages**.
 
 ## 🆕 News
 
+- **iPad / iPhone 1.0** · 4 Dec 2026 — 🍎 AutoFonic Mixer is now on the **[App Store](https://apps.apple.com/app/id6842666743)** for iPad and iPhone: the whole remote control (faders, monitor sends A–F, channel page, scenes, recorder, L-20 effects and graphic EQ, virtual soundcheck, monitors for the musicians, feedback finder, tuner) and a **demo mode** to try it without a mixer · 7-day free trial, then a one-time purchase
 - **2.9.27** · 4 Dec 2026 — 🔊 PC Windows: **all the mixer channels through the original ZOOM ASIO driver**, also on computers where it did not load · 🎬 PC: **Rename** button for scenes (names like "1 Church Band") · PC: channel names and instruments remembered for each scene
 - **2.9.25** · 3 Dec 2026 — 📱 phone: channel names and instruments are remembered **for each scene**: recall a scene and the names change with it
 - **2.9.22** · 2 Dec 2026 — 📱 phone, new add-ons (€3.99 each, free in the 7-day trial): 🎛 **Remote for the sound engineer** (another phone or tablet controls the whole mix from the back of the room) · 🎵 **Setlist with scenes** (each song recalls its mixer scene with one tap) · 🔊 PC Windows: all the mixer channels through WDM-KS even when the ZOOM ASIO driver does not load
@@ -53,10 +55,10 @@ every channel.  In **10 languages**.
 
 Full release notes: **[all versions](../../releases)**.
 
-**The ZOOM LiveTrak app for Android and PC.**  ZOOM's own control apps (L-20 Control, L-12 Control) run only on
-iPhone and iPad: AutoFonic Mixer is the **ZOOM L-20 / L-20R app for Android**, the **L12next remote control for
-Android**, and a **LiveTrak controller for Windows, Linux and Mac**.  Get it on
-**[Google Play](https://play.google.com/store/apps/details?id=com.autofonic.mixer)**.
+**The ZOOM LiveTrak app for Android, iPad / iPhone and PC.**  AutoFonic Mixer is the **ZOOM L-20 / L-20R app for
+Android**, the **L12next remote control for Android and iPad**, and a **LiveTrak controller for Windows, Linux and
+Mac**.  Get it on **[Google Play](https://play.google.com/store/apps/details?id=com.autofonic.mixer)** or on the
+**[App Store](https://apps.apple.com/app/id6842666743)**.
 
 <a id="download"></a>
 
@@ -67,6 +69,7 @@ Tap the button for your system: the download of the **latest version** starts ri
 | System | Download | Notes |
 |---|---|---|
 | 🤖 **Android** 8+ | [![Google Play](https://img.shields.io/badge/Get_it_on-Google_Play-45b86e?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.autofonic.mixer) | 7-day full trial, then a one-time purchase |
+| 🍎 **iPad / iPhone** (iOS 16+) | [![App Store](https://img.shields.io/badge/Download_on_the-App_Store-0d96f6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6842666743) | 7-day full trial, then a one-time purchase |
 | 🪟 **Windows** 10 / 11 | [![Windows](https://img.shields.io/badge/⬇_Download-Windows-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/francescorizzo-cyber/autofonic-mixer/releases/latest/download/AutoFonicMixer-DEMO-windows-x64-setup.exe) | install the **ZOOM driver** of your mixer first |
 | 🐧 **Linux** (Ubuntu / Debian) | [![Linux](https://img.shields.io/badge/⬇_Download-Linux-f9a825?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/francescorizzo-cyber/autofonic-mixer/releases/latest/download/AutoFonicMixer-DEMO-linux-x86_64.tar.gz) | unpack, then `sh installa.sh` |
 | 🍎 **Mac** (Apple Silicon) | [![Mac](https://img.shields.io/badge/⬇_Download-Mac-555555?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/francescorizzo-cyber/autofonic-mixer/releases/latest/download/AutoFonicMixer-DEMO-mac-arm64.dmg) | first time: right click → Open |
@@ -154,9 +157,9 @@ Sound check and AI need the **USB cable** (it carries every channel's audio) and
 | ![Mixer](immagini/01_mixer_L12next.png) | ![Sound check](immagini/02_soundcheck_line_check.png) |
 | ![Channel page](immagini/08_pagina_canale.png) | ![Status](immagini/05_finestra_stato.png) |
 
-## 📱 On Android
+## 📱 On Android, iPad and iPhone
 
-**[AutoFonic Mixer on Google Play](https://play.google.com/store/apps/details?id=com.autofonic.mixer)**: your phone becomes the mixer's remote control, right from the stage.
+**[AutoFonic Mixer on Google Play](https://play.google.com/store/apps/details?id=com.autofonic.mixer)** and **[on the App Store](https://apps.apple.com/app/id6842666743)** (iPad and iPhone): your phone or tablet becomes the mixer's remote control, right from the stage.
 
 - Faders, mute, solo, pan, monitor sends, channel page with EQ and curve, scenes
 - 🎤 **feedback finder** with the phone mic · 🎸 **tuner** · 💾 **saved setups**
@@ -184,7 +187,7 @@ You need the **code of your PC** (**🔑 Unlock** button in the program), then c
 - **🅿️ PayPal** (from 2.9.14): press **🅿 PayPal** in the program's **🔑 Unlock** window — **⚡ after paying the program unlocks by itself** and the unlock code arrives by email too.
   With an older version: [pay with PayPal here](https://paypal.me/AutoFonicMixer/9.99EUR), then email **autofonic.mixer@gmail.com** the code of your PC.
 
-Nothing to download.  On Android: from Google Play the full version is bought inside the app.
+Nothing to download.  On Android and on iPad / iPhone the full version is bought inside the app.
 
 ## 🛠️ Custom features on request
 
@@ -212,6 +215,9 @@ has been tried with an L-20R over Bluetooth and USB.
 L-20, plug the BTA-1 in **before** switching the mixer on and close the ZOOM app (the BTA-1 accepts one
 connection only).  With the L6: USB-C cable into the mixer's USB port, or a CME WIDI Jack in the MIDI socket.
 
+**iPad / iPhone**: install AutoFonic Mixer from the [App Store](https://apps.apple.com/app/id6842666743).  Same as Android: BTA-1 for L12next and
+L-20, USB-C cable for the L6, same Wi-Fi network for Behringer / Midas.  To try it without a mixer: ▶ Demo.
+
 **Mixer in another room**: Bluetooth has a short range.  Better: a small computer next to the mixer on the USB
 cable, controlled from the other room with remote desktop over Wi-Fi.
 
@@ -229,9 +235,8 @@ Mac computer: faders, mute, solo, pan, EQ, monitor mixes A–F, effect returns, 
 on Android and on the PC, where it also does the sound check and the automatic mix.  The original L-12 is not
 supported.
 
-**Is there an iPhone / iPad app?**  Not yet.  But with the [monitors from the phone](#phone-monitors) every
-musician can set their own monitor mix from an iPhone or iPad browser, with AutoFonic Mixer on the PC holding
-the mixer.
+**Is there an iPhone / iPad app?**  Yes, since 4 December 2026: AutoFonic Mixer on the
+[App Store](https://apps.apple.com/app/id6842666743), with a 7-day free trial.  The sound check and the AI mix are on the PC for now.
 
 **Does it work with the ZOOM L6 / L6max?**  Yes, with the USB-C cable, or wireless with a CME WIDI Jack.
 
@@ -239,7 +244,8 @@ the mixer.
 (Windows, Linux, Mac) over the network: faders, mute, EQ, compressor, gate, sends, mute groups, scenes.  With
 the XR18 / MR18 and the X32 (X-USB card) also the sound check and the automatic mix, listening to the USB audio.
 
-**Is it free?**  The PC version is a free demo; on Android there is a 7-day free trial, then a one-time purchase.
+**Is it free?**  The PC version is a free demo; on Android and on iPad / iPhone there is a 7-day free trial, then a
+one-time purchase.
 
 ## 🙏 Contributors
 
@@ -295,9 +301,10 @@ the XR18 / MR18 and the X32 (X-USB card) also the sound check and the automatic 
 
 ### Il tuo ZOOM LiveTrak, con un fonico dentro
 **ZOOM** L12next · L-20 / L-20R · L6 / L6max — **Behringer / Midas** XR12 · XR16 · XR18 / MR18 · X32 / M32<br>
-dal **PC** (Windows, Linux, Mac) e dal **telefono Android**
+dal **PC** (Windows, Linux, Mac), dal **telefono Android** e dall'**iPad / iPhone**
 
 [![Google Play](https://img.shields.io/badge/Google_Play-Android_·_prova_gratis_7_giorni-45b86e?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.autofonic.mixer)
+[![App Store](https://img.shields.io/badge/App_Store-iPad_·_iPhone_·_prova_gratis_7_giorni-0d96f6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6842666743)
 [![PC](https://img.shields.io/badge/PC-Windows_·_Linux_·_Mac-555555?style=for-the-badge)](#scarica)
 [![Video](https://img.shields.io/badge/▶_Video-1_minuto-e53935?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/gXs7_-YmX_0)
 
@@ -309,6 +316,7 @@ tutti i canali.  In **10 lingue**.
 
 ## 🆕 Novità
 
+- **iPad / iPhone 1.0** · 4 dic 2026 — 🍎 AutoFonic Mixer ora è anche sull'**[App Store](https://apps.apple.com/app/id6842666743)** per iPad e iPhone: tutto il telecomando (fader, mandate monitor A–F, pagina del canale, scene, registratore, effetti ed EQ grafico del L-20, soundcheck virtuale, monitor per i musicisti, caccia ai fischi, accordatore) e una **modalità demo** per provarlo senza mixer · 7 giorni di prova gratis, poi un solo acquisto
 - **2.9.27** · 4 dic 2026 — 🔊 PC Windows: **tutti i canali del mixer con il driver ASIO originale della ZOOM**, anche sui computer dove non si caricava · 🎬 PC: tasto **Rinomina** per le scene (nomi come "1 Church Band") · PC: nomi e strumenti dei canali ricordati per ogni scena
 - **2.9.25** · 3 dic 2026 — 📱 telefono: nomi e strumenti dei canali ricordati **per ogni scena**: richiami una scena e i nomi cambiano con lei
 - **2.9.22** · 2 dic 2026 — 📱 telefono, nuovi acquisti (3,99 € ciascuno, gratis nei 7 giorni di prova): 🎛 **Telecomando per il tecnico** (un altro telefono o tablet comanda tutto il mix dal fondo della sala) · 🎵 **Scaletta con le scene** (ogni brano richiama la sua scena del mixer con un tocco) · 🔊 PC Windows: tutti i canali del mixer tramite WDM-KS anche quando il driver ZOOM ASIO non si carica
@@ -347,6 +355,7 @@ Tocca il pulsante del tuo sistema: parte subito lo scaricamento dell'**ultima ve
 | Sistema | Scarica | Note |
 |---|---|---|
 | 🤖 **Android** 8+ | [![Google Play](https://img.shields.io/badge/Disponibile_su-Google_Play-45b86e?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.autofonic.mixer) | 7 giorni di prova completa, poi un solo acquisto |
+| 🍎 **iPad / iPhone** (iOS 16+) | [![App Store](https://img.shields.io/badge/Scarica_da-App_Store-0d96f6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6842666743) | 7 giorni di prova completa, poi un solo acquisto |
 | 🪟 **Windows** 10 / 11 | [![Windows](https://img.shields.io/badge/⬇_Scarica-Windows-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/francescorizzo-cyber/autofonic-mixer/releases/latest/download/AutoFonicMixer-DEMO-windows-x64-setup.exe) | prima installa il **driver ZOOM** del tuo mixer |
 | 🐧 **Linux** (Ubuntu / Debian) | [![Linux](https://img.shields.io/badge/⬇_Scarica-Linux-f9a825?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/francescorizzo-cyber/autofonic-mixer/releases/latest/download/AutoFonicMixer-DEMO-linux-x86_64.tar.gz) | scompatta, poi `sh installa.sh` |
 | 🍎 **Mac** (Apple Silicon) | [![Mac](https://img.shields.io/badge/⬇_Scarica-Mac-555555?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/francescorizzo-cyber/autofonic-mixer/releases/latest/download/AutoFonicMixer-DEMO-mac-arm64.dmg) | prima volta: tasto destro → Apri |
@@ -431,9 +440,9 @@ imposta quella Wi-Fi come rete *privata*.
 
 Per sound check e AI servono il **cavo USB** (porta l'audio di ogni canale) e, su L12next e L-20, il **BTA-1**.
 
-## 📱 Su Android
+## 📱 Su Android, iPad e iPhone
 
-**[AutoFonic Mixer su Google Play](https://play.google.com/store/apps/details?id=com.autofonic.mixer)**: il telefono diventa il telecomando del mixer, dal palco.
+**[AutoFonic Mixer su Google Play](https://play.google.com/store/apps/details?id=com.autofonic.mixer)** e **[sull'App Store](https://apps.apple.com/app/id6842666743)** (iPad e iPhone): il telefono o il tablet diventa il telecomando del mixer, dal palco.
 
 - Fader, mute, solo, pan, mandate ai monitor, pagina del canale con EQ e curva, scene
 - 🎤 **caccia ai fischi** con il microfono del telefono · 🎸 **accordatore** · 💾 **setup salvati**
@@ -461,7 +470,7 @@ Ti serve il **codice del tuo PC** (pulsante **🔑 Sblocca** nel programma), poi
 - **🅿️ PayPal** (dalla 2.9.14): premi **🅿 PayPal** nella finestra **🔑 Sblocca** del programma — **⚡ dopo il pagamento il programma si sblocca da solo** e il codice di sblocco arriva anche per email.
   Con una versione precedente: [paga con PayPal qui](https://paypal.me/AutoFonicMixer/9.99EUR), poi scrivi a **autofonic.mixer@gmail.com** il codice del tuo PC.
 
-Senza scaricare niente.  Su Android: da Google Play la versione completa si compra dentro l'app.
+Senza scaricare niente.  Su Android e su iPad / iPhone la versione completa si compra dentro l'app.
 
 ## 🛠️ Personalizzazioni su richiesta
 
@@ -489,6 +498,9 @@ per Mac è stata provata con un L-20R, in Bluetooth e con il cavo USB.
 L-20 inserisci il BTA-1 **prima** di accendere il mixer e chiudi l'app ZOOM (il BTA-1 accetta un solo
 collegamento).  Con il L6: cavo USB-C nella presa USB del mixer, oppure un CME WIDI Jack nella presa MIDI.
 
+**iPad / iPhone**: installa AutoFonic Mixer dall'[App Store](https://apps.apple.com/app/id6842666743).  Come su Android: BTA-1 per L12next e
+L-20, cavo USB-C per il L6, stessa rete Wi-Fi per Behringer / Midas.  Per provarlo senza mixer: ▶ Demo.
+
 **Mixer in un'altra stanza**: il Bluetooth ha poca portata.  Meglio un piccolo computer accanto al mixer,
 sul cavo USB, comandato dall'altra stanza con il desktop remoto via Wi-Fi.
 
@@ -505,9 +517,8 @@ o Mac: fader, mute, solo, pan, EQ, mix monitor A–F, ritorni effetti, scene e r
 **C'è un'app per ZOOM L12next / L-12 su Android o Windows?**  Sì, AutoFonic Mixer supporta il L12next su Android
 e sul PC, dove fa anche il sound check e il mix automatico.  Il vecchio L-12 non è supportato.
 
-**C'è un'app per iPhone / iPad?**  Non ancora.  Ma con i [monitor dal telefono](#monitor-dal-telefono) ogni
-musicista regola il suo monitor dal browser di un iPhone o di un iPad, con AutoFonic Mixer sul PC che tiene il
-mixer.
+**C'è un'app per iPhone / iPad?**  Sì, dal 4 dicembre 2026: AutoFonic Mixer sull'[App Store](https://apps.apple.com/app/id6842666743),
+con 7 giorni di prova gratis.  Il sound check e il mix con l'AI per ora sono sul PC.
 
 **Funziona con ZOOM L6 / L6max?**  Sì, con il cavo USB-C, oppure senza fili con un CME WIDI Jack.
 
@@ -515,8 +526,8 @@ mixer.
 Mac) in rete: fader, mute, EQ, compressore, gate, mandate, mute group, scene.  Con XR18 / MR18 e X32 (scheda
 X-USB) anche il sound check e il mix automatico, ascoltando l'audio USB.
 
-**È gratis?**  La versione per PC è una demo gratuita; su Android ci sono 7 giorni di prova gratis, poi un solo
-acquisto.
+**È gratis?**  La versione per PC è una demo gratuita; su Android e su iPad / iPhone ci sono 7 giorni di prova
+gratis, poi un solo acquisto.
 
 ## 🙏 Chi ha contribuito
 
