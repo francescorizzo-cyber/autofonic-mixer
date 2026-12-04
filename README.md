@@ -24,6 +24,8 @@ every channel.  In **10 languages**.
 
 ## 🆕 News
 
+- **2.9.27** · 4 Dec 2026 — 🔊 PC Windows: **all the mixer channels through the original ZOOM ASIO driver**, also on computers where it did not load · 🎬 PC: **Rename** button for scenes (names like "1 Church Band") · PC: channel names and instruments remembered for each scene
+- **2.9.25** · 3 Dec 2026 — 📱 phone: channel names and instruments are remembered **for each scene**: recall a scene and the names change with it
 - **2.9.22** · 2 Dec 2026 — 📱 phone, new add-ons (€3.99 each, free in the 7-day trial): 🎛 **Remote for the sound engineer** (another phone or tablet controls the whole mix from the back of the room) · 🎵 **Setlist with scenes** (each song recalls its mixer scene with one tap) · 🔊 PC Windows: all the mixer channels through WDM-KS even when the ZOOM ASIO driver does not load
 - **2.9.20** · 2 Dec 2026 — 💳 PC full version back to **€9.99**, one time only (card or PayPal, the program unlocks by itself)
 - **2.9.19** · 2 Dec 2026 — 🔊 PC: if the computer gives only silence from the mixer, AutoFonic **tries the next audio driver by itself** and tells you what to check · 📄 report saved on your real Desktop · QR window fits small screens (click the QR to enlarge it)
@@ -307,6 +309,8 @@ tutti i canali.  In **10 lingue**.
 
 ## 🆕 Novità
 
+- **2.9.27** · 4 dic 2026 — 🔊 PC Windows: **tutti i canali del mixer con il driver ASIO originale della ZOOM**, anche sui computer dove non si caricava · 🎬 PC: tasto **Rinomina** per le scene (nomi come "1 Church Band") · PC: nomi e strumenti dei canali ricordati per ogni scena
+- **2.9.25** · 3 dic 2026 — 📱 telefono: nomi e strumenti dei canali ricordati **per ogni scena**: richiami una scena e i nomi cambiano con lei
 - **2.9.22** · 2 dic 2026 — 📱 telefono, nuovi acquisti (3,99 € ciascuno, gratis nei 7 giorni di prova): 🎛 **Telecomando per il tecnico** (un altro telefono o tablet comanda tutto il mix dal fondo della sala) · 🎵 **Scaletta con le scene** (ogni brano richiama la sua scena del mixer con un tocco) · 🔊 PC Windows: tutti i canali del mixer tramite WDM-KS anche quando il driver ZOOM ASIO non si carica
 - **2.9.20** · 2 dic 2026 — 💳 versione completa per PC di nuovo a **9,99 €**, una volta sola (carta o PayPal, il programma si sblocca da solo)
 - **2.9.19** · 2 dic 2026 — 🔊 PC: se il computer manda solo silenzio dal mixer, AutoFonic **prova da solo il driver audio successivo** e ti dice cosa controllare · 📄 rapporto salvato sul Desktop vero · la finestra del QR si adatta agli schermi piccoli (clic sul QR per ingrandirlo)
