@@ -1,6 +1,6 @@
 # AutoFonic Mixer - Informativa sulla privacy / Privacy policy
 
-*Ultimo aggiornamento / Last updated: 20/11/2026*
+*Ultimo aggiornamento / Last updated: 04/12/2026*
 
 ## Italiano
 
@@ -33,6 +33,12 @@ nessun dato personale**.
 - Nessuna pubblicità, nessuna statistica, nessun tracciamento.  L'app per telefono non si collega a internet
   (tranne la verifica degli acquisti con Google Play nella versione del Play Store).
 
+- **App per iPad e iPhone** (dal 12/2026): valgono le stesse regole.  Gli acquisti sono gestiti interamente
+  dall'**App Store** di Apple; l'app riceve solo la conferma dell'acquisto.  La **rete locale** si usa solo per
+  trovare e comandare i mixer Behringer / Midas (X Air, X32) e, se lo accendi, per il monitor dei musicisti e il
+  telecomando del tecnico (pagina sulla rete locale, niente passa da internet).  La data d'inizio della prova resta
+  nel portachiavi del dispositivo.
+
 Contatto: **autofonic.mixer@gmail.com**
 
 ## English
@@ -49,6 +55,10 @@ data**.
   stored or sent to anyone.  The microphone turns off when you close the window.
 - **Settings**: channel names, instruments, scene names, saved setups, language and the trial start date stay **only on your
   device**.
+- **iPad and iPhone app** (from 12/2026): the same rules apply.  Purchases are handled entirely by Apple's **App
+  Store**; the app only receives the purchase confirmation.  The **local network** is used only to find and control
+  Behringer / Midas mixers (X Air, X32) and, if you turn it on, for the musicians' monitor and the engineer's remote
+  (a page on the local network, nothing goes through the internet).  The trial start date stays in the device keychain.
 - **Purchases (Google Play)**: payment is handled entirely by Google Play.  The app only receives the confirmation
   that the full version was purchased; no payment data reaches the developer through the app.
 - **Report**: the "Report" button prepares a technical text (phone model, Android version, messages exchanged with
