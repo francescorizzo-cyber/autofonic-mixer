@@ -51,6 +51,10 @@ img{max-width:100%;height:auto;border-radius:12px;display:block}
 .chips span{display:inline-block;border:1.5px solid var(--gold);border-radius:999px;padding:2px 12px;margin:3px}
 table{border-collapse:collapse;width:100%}td,th{padding:8px;border-bottom:1px solid #3334;text-align:left}
 small{color:var(--muted)}a{color:var(--blue)}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0 10px}
+.dl a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:16px 10px;border-radius:16px;text-decoration:none;font-weight:700;font-size:18px;color:#fff;text-align:center;min-height:92px}
+.dl a span{font-size:30px;line-height:1}.dl a small{color:rgba(255,255,255,.85);font-weight:500;font-size:13px}
+.dl .win{background:#0b6cd6}.dl .lin{background:#3c3f45}.dl .mac{background:#1d1d1f;border:1px solid #555}.dl .gp{background:#1a8f4a}.dl .as{background:#0d96f6}
 </style>
 </head>
 <body>
@@ -61,12 +65,16 @@ small{color:var(--muted)}a{color:var(--blue)}
 <p class="lead">Comanda il tuo <strong>ZOOM LiveTrak L-20, L-20R, L12next, L6 e L6max</strong> dal telefono Android, dall'iPad o dall'iPhone, o da un computer Windows, Linux o Mac. AutoFonic Mixer è l'<strong>app per L-20 / L-20R su Android</strong>, ora anche <strong>sull'App Store per iPad e iPhone</strong>, e il <strong>telecomando LiveTrak per il PC</strong>.</p>
 <p>🎛 <strong>Sul PC anche Behringer X Air</strong> (XR12, XR16, XR18, X18, Midas MR12 / MR18) e <strong>X32 / Midas M32</strong>, in Wi-Fi o con il cavo di rete: fader, EQ, monitor, scene, sound check e l'AI che muove i fader.</p>
 <p><a href="../">English</a></p>
-<div class="btns">
-<a class="btn g" style="font-size:19px;padding:14px 26px" href="https://play.google.com/store/apps/details?id=com.autofonic.mixer">▶ Scarica da Google Play · prova gratis 7 giorni</a>
-<a class="btn" style="font-size:19px;padding:14px 26px;background:#0d96f6;color:#fff" href="https://apps.apple.com/app/id6842666743">🍎 Scarica dall'App Store · iPad · iPhone</a>
-<a class="btn o" href="https://github.com/francescorizzo-cyber/autofonic-mixer#scarica">Versione per PC: Windows · Linux · Mac</a>
-<a class="btn" style="background:#e53935;color:#fff" href="https://youtu.be/gXs7_-YmX_0">▶ Guarda il video (1 min)</a>
+<p style="margin:18px 0 0;font-size:20px"><strong>⬇️ Scarica AutoFonic Mixer</strong></p>
+<div class="dl">
+<a class="win" href="https://github.com/francescorizzo-cyber/autofonic-mixer/releases/latest/download/AutoFonicMixer-DEMO-windows-x64-setup.exe"><span>🪟</span>Windows<small>Windows 10 / 11 · demo gratis</small></a>
+<a class="lin" href="https://github.com/francescorizzo-cyber/autofonic-mixer/releases/latest/download/AutoFonicMixer-DEMO-linux-x86_64.tar.gz"><span>🐧</span>Linux<small>Ubuntu / Debian · demo gratis</small></a>
+<a class="mac" href="https://github.com/francescorizzo-cyber/autofonic-mixer/releases/latest/download/AutoFonicMixer-DEMO-mac-arm64.dmg"><span>🍎</span>Mac<small>Apple Silicon · demo gratis</small></a>
+<a class="gp" href="https://play.google.com/store/apps/details?id=com.autofonic.mixer"><span>▶</span>Google Play<small>Android · prova 7 giorni</small></a>
+<a class="as" href="https://apps.apple.com/app/id6842666743"><span>📱</span>App Store<small>iPhone · iPad · prova 7 giorni</small></a>
 </div>
+<p style="margin:0 0 10px"><small>La versione per computer è una demo gratuita di 7 giorni; una licenza (9,99 €) la sblocca su Windows, Linux e Mac.</small></p>
+<div class="btns"><a class="btn" style="background:#e53935;color:#fff" href="https://youtu.be/gXs7_-YmX_0">▶ Guarda il video (1 min)</a></div>
 </header>
 
 <section class="card" id="novita" style="margin:4px 0 28px;border:2px solid var(--green)">
@@ -159,6 +167,13 @@ small{color:var(--muted)}a{color:var(--blue)}
 <p><strong>Funziona con ZOOM L6 / L6max?</strong><br>Sì, con il cavo USB-C, oppure senza fili con un CME WIDI Jack.</p>
 <p><strong>Funziona con Behringer XR18, XR12, XR16 o X32 / Midas M32?</strong><br>Sì, sul PC (Windows, Linux, Mac) in rete: fader, mute, EQ, compressore, gate, mandate, mute group, scene. Con XR18 / MR18 e X32 anche il sound check e il mix automatico.</p>
 <p><strong>È gratis?</strong><br>Android e iPad / iPhone: 7 giorni di prova gratis, poi un solo acquisto. PC: demo gratuita di 7 giorni (manda solo il codice del PC per sapere quando è iniziata la prova), poi la versione completa a 9,99 €, una volta sola: paghi con la carta e ricevi subito il codice di sblocco.</p>
+
+<div class="card" style="margin:36px 0 0">
+<p style="margin:0 0 8px;font-size:20px"><strong>🍎 AutoFonic Mixer per Mac (Apple Silicon)</strong></p>
+<p style="margin:0 0 10px">Firmato e controllato da Apple: si apre con un doppio clic, senza avvisi. Demo gratuita di 7 giorni, poi la stessa licenza del PC: <strong>una licenza vale per Windows, Linux e Mac</strong>.</p>
+<div class="btns" style="margin:12px 0 4px"><a class="btn" href="https://github.com/francescorizzo-cyber/autofonic-mixer/releases/latest/download/AutoFonicMixer-DEMO-mac-arm64.dmg">⬇️ Scarica per Mac (.dmg)</a><a class="btn o" href="https://buy.stripe.com/fZu8wO1DR85S9pugiB63K00">Acquista la versione completa · 9,99 €</a></div>
+<p style="margin:0"><small>Mac con chip Apple (M1, M2, M3, M4).</small></p>
+</div>
 
 <div class="card" style="margin:36px 0 0">
 <p style="margin:0 0 8px;font-size:20px"><strong>🔑 Versione completa per PC: 9,99 €, una volta sola</strong></p>
