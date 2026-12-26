@@ -286,8 +286,10 @@ one-time purchase.
   "MUTE only in the main mix" option, which keeps a channel in the monitors (2.9.11). Thank you Thomas!
 - **Michalis** (L-20 live with Windows): his requests became "Join channels in stereo" on the PC (2.9.15), the AI
   that moves the L-20 faders (2.9.16) and FX1 RTN + FX2 RTN in the stereo link (2.9.18), and his patient reports
-  made the Windows audio smarter: if a driver gives only silence the next one is tried by itself (2.9.19). Thank you
-  Michalis!
+  made the Windows audio smarter: if a driver gives only silence the next one is tried by itself (2.9.19). He also
+  checked the Greek names of the master EQ presets (2.9.63), asked for "Clear Recents" in the chat (2.9.64), the
+  Outdoor / Open Air preset and the instrument variants of the channel presets (2.9.65 · iOS 1.1.21), and spotted the
+  broken 2.9.65 Windows installer, which was rebuilt the same day. Thank you Michalis!
 - **The L-20R users** who sent reports from their mixers: thanks to them the FX1 / FX2 return faders were found
   in the mixer state and are now in the app (2.8.23).
 
@@ -569,8 +571,10 @@ gratis, poi un solo acquisto.
   (2.9.10) e l'opzione «MUTE solo nel mix principale», che lascia il canale nei monitor (2.9.11). Grazie Thomas!
 - **Michalis** (L-20 dal vivo con Windows): dalle sue richieste sono nati «Unisci canali in stereo» sul PC (2.9.15),
   l'AI che muove i fader del L-20 (2.9.16) e FX1 RTN + FX2 RTN nell'unione stereo (2.9.18), e i suoi rapporti pazienti
-  hanno reso più furbo l'audio su Windows: se un driver dà solo silenzio si prova da solo il successivo (2.9.19).
-  Grazie Michalis!
+  hanno reso più furbo l'audio su Windows: se un driver dà solo silenzio si prova da solo il successivo (2.9.19). Ha
+  anche controllato i nomi greci dei preset dell'EQ del master (2.9.63), chiesto «Cancella recenti» nella chat
+  (2.9.64), il preset Outdoor / Open Air e le varianti per strumento dei preset dei canali (2.9.65 · iOS 1.1.21), e
+  ha scoperto l'installatore Windows della 2.9.65 rotto, rifatto lo stesso giorno. Grazie Michalis!
 - **Gli utenti del L-20R** che hanno mandato i rapporti dai loro mixer: grazie a loro sono stati trovati nello
   stato del mixer i fader dei ritorni FX1 / FX2, che ora sono nell'app (2.8.23).
 
