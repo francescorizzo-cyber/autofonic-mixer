@@ -1,11 +1,22 @@
 # AutoFonic Mixer - Informativa sulla privacy / Privacy policy
 
-*Ultimo aggiornamento / Last updated: 04/12/2026*
+*Ultimo aggiornamento / Last updated: 28/12/2026*
 
 ## Italiano
 
-AutoFonic Mixer (programma per PC e app per Android) **non raccoglie, non salva su server e non condivide
-nessun dato personale**.
+AutoFonic Mixer (programma per PC, app per Android, iPad e iPhone) **non raccoglie il tuo nome, la tua email, la
+posizione o altri dati che dicono chi sei**.  L'unica parte che usa internet per i contenuti è la **chat con l'AI
+online**, spiegata qui sotto, e solo quando le scrivi una domanda.
+
+- **Chat con il mixer – AI online** (telefono e iPad; i comandi rapidi e la chat offline restano sul dispositivo):
+  quando mandi una domanda all'AI online, la domanda, le impostazioni attuali del mixer, i nomi e gli strumenti dei
+  canali, la lingua, la versione dell'app e un **codice anonimo dell'installazione** (serve solo per il saldo delle
+  domande) vanno al servizio di AutoFonic Mixer (ospitato su Cloudflare), che passa domanda e impostazioni ad
+  **Anthropic**, il fornitore dell'AI, per preparare la risposta.  Dal 28/12/2026 domanda e risposta, con il modello
+  di mixer e la lingua, restano **30 giorni** in un registro **senza il codice dell'installazione**, che lo
+  sviluppatore legge per migliorare le risposte; poi si cancellano da sole.  Non scrivere nomi o dati personali
+  nelle domande.  Il servizio tiene anche dei **conteggi anonimi**: quante domande e quanti dispositivi diversi al
+  mese, divisi per famiglia di mixer (ZOOM / Behringer) e per sistema (Android / iOS).
 
 - **Bluetooth**: l'app usa il Bluetooth solo per collegarsi al mixer ZOOM tramite l'adattatore BTA-1 e
   scambiare con lui i comandi (fader, mute, EQ, scene...).  Non cerca la tua posizione: su Android 12 e
@@ -30,8 +41,9 @@ nessun dato personale**.
   **rete locale** per i telefoni dei musicisti (codice di 4 cifre, risponde solo agli indirizzi della rete locale).
   Il telefono ricorda solo il codice, il monitor scelto e un numero a caso per farsi riconoscere; il nome dei monitor
   resta sul PC.  Niente passa da internet.
-- Nessuna pubblicità, nessuna statistica, nessun tracciamento.  L'app per telefono non si collega a internet
-  (tranne la verifica degli acquisti con Google Play nella versione del Play Store).
+- Nessuna pubblicità e nessun tracciamento; le sole statistiche sono i conteggi anonimi della chat con l'AI online
+  descritti sopra.  L'app per telefono si collega a internet solo per la chat con l'AI online e per la verifica
+  degli acquisti (Google Play, App Store).
 
 - **App per iPad e iPhone** (dal 12/2026): valgono le stesse regole.  Gli acquisti sono gestiti interamente
   dall'**App Store** di Apple; l'app riceve solo la conferma dell'acquisto.  La **rete locale** si usa solo per
@@ -43,8 +55,19 @@ Contatto: **autofonic.mixer@gmail.com**
 
 ## English
 
-AutoFonic Mixer (PC program and Android app) **does not collect, store on servers or share any personal
-data**.
+AutoFonic Mixer (PC program, Android, iPad and iPhone app) **does not collect your name, your email, your location
+or other data that say who you are**.  The only part that uses the internet for content is the **online AI chat**,
+explained below, and only when you send it a question.
+
+- **Chat with your mixer – online AI** (phone and iPad; quick commands and the offline chat stay on the device):
+  when you send a question to the online AI, the question, the current mixer settings, the channel names and
+  instruments, the language, the app version and an **anonymous installation code** (used only for your question
+  balance) go to the AutoFonic Mixer service (hosted on Cloudflare), which passes the question and the settings to
+  **Anthropic**, the AI provider, to prepare the answer.  From 28/12/2026 the question and the answer, with the
+  mixer model and the language, stay for **30 days** in a log **without the installation code**, which the
+  developer reads to improve the answers; then they are deleted automatically.  Do not write names or personal
+  data in your questions.  The service also keeps **anonymous counts**: how many questions and how many different
+  devices per month, by mixer family (ZOOM / Behringer) and by system (Android / iOS).
 
 - **Bluetooth**: the app uses Bluetooth only to connect to the ZOOM mixer through the BTA-1 adapter and exchange
   commands with it (faders, mute, EQ, scenes...).  It does not look for your location: on Android 12 and later the
@@ -73,7 +96,7 @@ data**.
   **local network** for the musicians' phones (4-digit code, it answers only addresses of the local network).  The
   phone remembers only the code, the chosen monitor and a random number to recognise itself; the monitor names stay
   on the PC.  Nothing goes through the internet.
-- No ads, no analytics, no tracking.  The phone app does not connect to the internet (except checking purchases with
-  Google Play in the Play Store version).
+- No ads and no tracking; the only statistics are the anonymous counts of the online AI chat described above.  The
+  phone app connects to the internet only for the online AI chat and to check purchases (Google Play, App Store).
 
 Contact: **autofonic.mixer@gmail.com**
